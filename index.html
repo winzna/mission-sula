@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080b12">
+<title>MISSION 001 — Sula AlOmli</title>
+<style>
+:root{--bg:#080b12;--panel:#0e1521;--line:#203449;--green:#72f5b2;--mint:#b5ffda;--muted:#8ea2b8;--white:#edf7ff;--pink:#ff8eb5}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -20%,#173044 0%,#0b111b 42%,var(--bg) 76%);color:var(--white);font:15px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;display:grid;place-items:center;padding:22px}
+main{width:min(760px,100%);border:1px solid #294057;border-radius:18px;overflow:hidden;background:rgba(10,16,26,.94);box-shadow:0 24px 90px #0009,0 0 45px #42d99b12}
+.top{height:48px;display:flex;align-items:center;gap:8px;padding:0 17px;background:#111c2a;border-bottom:1px solid var(--line);color:#a9bacb;font-size:12px}
+.dot{width:9px;height:9px;border-radius:50%;background:#ff6d79}.dot:nth-child(2){background:#ffc65c}.dot:nth-child(3){background:#69dba0}
+.top span:last-child{margin-left:auto;letter-spacing:.12em}
+.content{padding:clamp(22px,5vw,46px)}
+.kicker{color:var(--green);font-size:11px;letter-spacing:.22em;text-transform:uppercase}
+h1{font-size:clamp(28px,6vw,48px);line-height:1.12;margin:12px 0 10px;letter-spacing:-.05em}
+h1 .name{color:var(--green);text-shadow:0 0 24px #72f5b255}
+.sub{color:var(--muted);margin:0 0 28px}
+.rule{height:1px;background:linear-gradient(90deg,var(--green),transparent);opacity:.45;margin:24px 0}
+.status{display:flex;align-items:center;gap:9px;color:var(--green);font-size:12px}
+.pulse{width:7px;height:7px;background:var(--green);border-radius:50%;box-shadow:0 0 12px var(--green);animation:pulse 1.7s infinite}
+@keyframes pulse{50%{opacity:.3;box-shadow:0 0 2px var(--green)}}
+.panel{background:linear-gradient(145deg,#111e2d,#0c1420);border:1px solid var(--line);border-radius:12px;padding:20px;margin:18px 0}
+.label{font-size:10px;color:var(--green);letter-spacing:.2em;margin-bottom:9px}
+.mission{font-size:clamp(19px,4vw,25px);font-weight:700;color:#fff}
+.meta{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:17px}
+.meta div{background:#0a111b;border:1px solid #1c2b3b;border-radius:8px;padding:12px}
+.meta small{display:block;color:var(--muted);font-size:10px;letter-spacing:.12em;margin-bottom:4px}
+.meta strong{font-size:13px;color:#d8e7f3;font-weight:500}
+.terminal{background:#050a10;border:1px solid #1a3440;border-radius:10px;padding:16px;color:#b8c9d6;font-size:12px;min-height:112px}
+.terminal p{margin:3px 0}.green{color:var(--green)}.dim{color:#6e8398}
+button{appearance:none;border:1px solid #5ad99e;background:linear-gradient(180deg,#173b31,#10281f);color:#cffff0;padding:14px 18px;border-radius:9px;font:700 12px ui-monospace,monospace;letter-spacing:.12em;cursor:pointer;width:100%;margin-top:16px;transition:.2s}
+button:hover{filter:brightness(1.2);transform:translateY(-1px);box-shadow:0 8px 28px #42d99b22}
+button:focus-visible{outline:2px solid white;outline-offset:3px}
+.secret{display:none;border:1px solid #563348;background:linear-gradient(135deg,#211523,#111725);border-radius:12px;padding:22px;margin-top:18px;animation:appear .5s ease}
+.secret.show{display:block}
+@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.heart{font-size:25px;color:var(--pink)}
+.secret h2{font-size:clamp(20px,4vw,27px);line-height:1.3;margin:8px 0 12px;color:#fff}
+.secret p{color:#d4dce7;margin:8px 0}
+.signature{color:var(--pink)!important;margin-top:18px!important}
+footer{text-align:center;color:#60758a;font-size:10px;letter-spacing:.13em;margin-top:28px}
+@media(max-width:480px){.meta{grid-template-columns:1fr}.content{padding:23px 19px}}
+</style>
+</head>
+<body>
+<main>
+  <div class="top"><i class="dot"></i><i class="dot"></i><i class="dot"></i><span>SECURE CONNECTION // ENCRYPTED</span></div>
+  <section class="content">
+    <div class="status"><i class="pulse"></i> SYSTEM ONLINE <span class="dim">/ PRIVATE CHANNEL</span></div>
+    <p class="kicker">special transmission · mission 001</p>
+    <h1>Hello,<br><span class="name">Agent Sula.</span></h1>
+    <p class="sub">A little message from someone who's always on your team.</p>
+    <div class="rule"></div>
+    <div class="panel">
+      <div class="label">MISSION OBJECTIVE</div>
+      <div class="mission">Tomorrow's exam. One question at a time.</div>
+      <div class="meta">
+        <div><small>THREAT DETECTED</small><strong>Overthinking.exe</strong></div>
+        <div><small>DEFENSE SYSTEM</small><strong>Your hard work + calm</strong></div>
+        <div><small>ACCESS LEVEL</small><strong>Future Cybersecurity Pro</strong></div>
+        <div><small>SUPPORT STATUS</small><strong class="green">Always available ♥</strong></div>
+      </div>
+    </div>
+    <div class="terminal" aria-live="polite">
+      <p><span class="green">sula@secure-terminal:~$</span> verify --confidence</p>
+      <p class="dim">Scanning late nights, effort, and everything you've learned...</p>
+      <p><span class="green">[OK]</span> Hard work detected.</p>
+      <p><span class="green">[OK]</span> Capable human detected.</p>
+      <p><span class="green">[OK]</span> Someone is very proud of you.</p>
+    </div>
+    <button id="unlock" type="button">[ DECRYPT YOUR PERSONAL MESSAGE ]</button>
+    <section class="secret" id="secret" aria-live="polite">
+      <div class="heart">♥</div>
+      <h2>You've got this, Sula.</h2>
+      <p>I know today might feel a little heavy, and that's okay. You don't have to feel perfectly motivated to do well tomorrow.</p>
+      <p>Take a breath, trust the work you've put in, and take it one question at a time. You are more capable than your worries are letting you believe right now.</p>
+      <p>And whatever happens in that exam, it won't change how proud I am of you. Your worth is bigger than one grade, one test, or one difficult day.</p>
+      <p class="signature">I'm in your corner. Always. ❤️</p>
+    </section>
+    <footer>END OF TRANSMISSION · YOU ARE NOT DOING THIS ALONE</footer>
+  </section>
+</main>
+<script>
+const button=document.getElementById('unlock');
+const secret=document.getElementById('secret');
+button.addEventListener('click',()=>{
+  secret.classList.add('show');
+  button.textContent='[ MESSAGE DECRYPTED ✓ ]';
+  button.disabled=true;
+  button.style.opacity='.72';
+  secret.scrollIntoView({behavior:'smooth',block:'nearest'});
+});
+</script>
+</body>
+</html>
